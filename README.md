@@ -1,18 +1,24 @@
-# Quartz v4
+# Private credit and asset-based lending
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+**Live site: https://fizzler00.github.io/credit-prive/**
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
-Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility and ease-of-use.
+A study notebook on private credit and asset-based lending, written in French: how wealthy clients and family offices refinance prime real estate and finance yachts, business jets, art, collections, gold and precious stones, often with private debt funds. The site has 151 Markdown pages, with an English-French glossary of the trade's terms.
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Who it is for
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+Anyone learning the liability side of private wealth: students, junior analysts and anyone preparing to work with a debt advisor or a private bank. It goes from credit fundamentals (loan-to-value, repayment capacity, exit, recourse, seniority) to lenders, security and structuring, jurisdictions, and one chapter per asset class. Fictional credit cases, set up as small data rooms, let the reader practise a credit decision.
 
-## Sponsors
+## How it is built
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+- **Written with Claude.** The notes are drafted with Claude in an Obsidian vault, where I direct and review them.
+- **Every fact is sourced.** Each note lists its sources, each with a link and a date. A figure without a source is marked as an order of magnitude.
+- **Checked before publishing.** A rule-based checker in the vault controls every note (fixed sections, number of sources, links and dates, length). The export to this site refuses private material and stops on any broken link.
+- **Published with [Quartz](https://quartz.jzhao.xyz/).** A script exports the vault notes into `content/`, builds the site and pushes it; GitHub Pages serves it.
+
+## Status
+
+Started on 2026-11-23. Active: new notes and cases are added over time.
+
+## Credits
+
+The site engine is [Quartz](https://github.com/jackyzha0/quartz) by Jacky Zhao, under the MIT license (see `LICENSE.txt`). The notes in `content/` are mine.
