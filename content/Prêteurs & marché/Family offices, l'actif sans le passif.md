@@ -36,7 +36,6 @@ aliases: ["single-family office", "multi-family office"]
 
 - Hub : [[Prêteurs & marché/Hub - Prêteurs & marché|Hub - Prêteurs & marché]]
 - Notions voisines : [[Prêteurs & marché/Crédit privé|Crédit privé]], [[Prêteurs & marché/Fonds de dette|Fonds de dette]], [[Prêteurs & marché/Banques privées et actifs sous gestion|Banques privées et actifs sous gestion]], [[Fondamentaux du crédit/Bankability et les C du crédit|Bankability et les C du crédit]]
-- Stage 2027 : Single Family Office, la fiche du type de maison
 
 ## Sources
 
